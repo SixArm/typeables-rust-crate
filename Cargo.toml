@@ -3,6 +3,7 @@ name = "typeables"
 version = "2.2.0"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 edition = "2021"
+rust-version = "1.99"
 description = "Typeables: Rust crate of type aliases. By SixArm.com."
 readme = "README.md"
 repository = "https://github.com/sixarm/typeables-rust-crate/"
